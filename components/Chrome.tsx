@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 export function Header() {
   return (
     <header className="sticky top-0 z-10 border-b border-line bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3">
+      <div className="mx-auto flex site-container flex-wrap items-center justify-between gap-3 px-5 py-3">
         <Link
           href="/"
           className="text-xl font-extrabold tracking-[.14em] text-navy"
@@ -39,7 +39,7 @@ export function Header() {
 export function Footer() {
   return (
     <footer className="bg-deep pt-14 pb-6 text-sm text-blue-100 sm:pt-16">
-      <div className="mx-auto max-w-6xl px-5">
+      <div className="mx-auto site-container px-5">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.9fr_1fr_1fr_1.15fr] lg:gap-12">
           <div>
             <Link

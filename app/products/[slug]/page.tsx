@@ -33,7 +33,7 @@ export default async function ProductPage({ params }: Props) {
     ...(p.image && { image: SITE.url + p.image }),
   };
   return (
-    <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-2">
+    <section className="mx-auto grid site-container items-center gap-10 px-5 py-16 md:grid-cols-2">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}

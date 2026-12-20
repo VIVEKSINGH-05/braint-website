@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function Products() {
   return (
-    <section className="mx-auto max-w-6xl px-5 py-16">
+    <section className="mx-auto site-container px-5 py-16">
       <h1 className="mb-8 text-4xl font-extrabold text-navy">
         Our Packaging Machines
       </h1>

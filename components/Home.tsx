@@ -17,13 +17,13 @@ export default function Home() {
       <section className="relative isolate flex min-h-[500px] items-center overflow-hidden bg-slate-100 py-16">
         <div className="absolute inset-0 -z-10 bg-blue-200" aria-hidden="true">
           <img
-            src="/images/homebg2.avif"
+            src="/coverImages/homebg2.avif"
             alt=""
             className="h-full w-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/10 md:from-white/85 md:via-white/70 md:to-transparent" />
         </div>
-        <div className="mx-auto w-full max-w-6xl px-5">
+        <div className="mx-auto w-full site-container px-5">
           <div className="max-w-xl">
             <p className="mb-2 text-xs font-semibold text-brand">
               ENGINEERING EFFICIENT PACKAGING
@@ -56,7 +56,7 @@ export default function Home() {
       </section>
 
       <section className="bg-soft py-6">
-        <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-5 px-5 md:grid-cols-4">
+        <ul className="mx-auto grid site-container grid-cols-2 gap-5 px-5 md:grid-cols-4">
           {stats.map(([big, small]) => (
             <li key={big} className="border-l-2 border-brand pl-4">
               <b className="block text-xl text-navy">{big}</b>
@@ -65,12 +65,12 @@ export default function Home() {
           ))}
         </ul>
       </section>
-          
+
       <IndustriesSection />
       <GlobalPresenceSection />
 
       <section className="py-16">
-        <div className="mx-auto max-w-6xl px-5">
+        <div className="mx-auto site-container px-5">
           <h2 className="text-3xl font-extrabold text-navy">
             Our Packaging Machines
           </h2>
@@ -84,7 +84,7 @@ export default function Home() {
       </section>
 
       <section className="bg-navy py-16 text-white">
-        <div className="mx-auto max-w-6xl px-5">
+        <div className="mx-auto site-container px-5">
           <h2 className="text-3xl font-extrabold">
             Engineered for Efficiency.{" "}
             <span className="text-brand">Built for Your Growth.</span>

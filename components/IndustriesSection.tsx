@@ -22,7 +22,7 @@ function IndustryIcon({ type }: { type: string }) {
 export default function IndustriesSection() {
   return (
     <section className="bg-white py-14 md:py-16">
-      <div className="mx-auto max-w-6xl px-5">
+      <div className="mx-auto site-container px-5">
         <div className="mb-7 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="mb-2 text-xs font-bold tracking-[0.2em] text-brand">INDUSTRIES WE SERVE</p>

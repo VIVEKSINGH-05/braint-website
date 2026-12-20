@@ -1,4 +1,11 @@
 @import "tailwindcss";
+
+:root {
+  --site-content-width: 86rem;
+}
+.site-container {
+  max-width: var(--site-content-width);
+}
 @theme {
   --color-navy: #0b2a5b;
   --color-deep: #071c40;

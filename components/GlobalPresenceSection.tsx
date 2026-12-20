@@ -7,7 +7,7 @@ export default function GlobalPresenceSection() {
         <img src="/images/global-presence-bg.jpg" alt="" loading="lazy" className="h-full w-full object-cover object-center opacity-80" />
         <div className="absolute inset-0 bg-gradient-to-r from-deep via-deep/90 to-deep/30" />
       </div>
-      <div className="mx-auto grid max-w-6xl gap-9 px-5 md:grid-cols-[1fr_1.15fr] md:items-end">
+      <div className="mx-auto grid site-container gap-9 px-5 md:grid-cols-[1fr_1.15fr] md:items-end">
         <div>
           <p className="mb-2 text-xs font-bold tracking-[0.2em] text-brand">A GLOBAL PRESENCE</p>
           <h2 className="max-w-lg text-3xl font-extrabold leading-tight text-white md:text-4xl">Delivering Packaging Solutions Worldwide</h2>
