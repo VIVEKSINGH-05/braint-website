@@ -1,0 +1,106 @@
+import Link from "next/link";
+import { products } from "@/lib/products";
+import ProductCard from "@/components/ProductCard";
+import IndustriesSection from "@/components/IndustriesSection";
+import GlobalPresenceSection from "@/components/GlobalPresenceSection";
+
+const stats = [
+  ["5+", "Years of Experience"],
+  ["50+", "Happy Clients"],
+  ["Reliable", "Support and Services"],
+  ["End-to-End", "Packaging Solution"],
+];
+
+export default function Home() {
+  return (
+    <>
+      <section className="relative isolate flex min-h-[500px] items-center overflow-hidden bg-slate-100 py-16">
+        <div className="absolute inset-0 -z-10 bg-blue-200" aria-hidden="true">
+          <img
+            src="/images/homebg2.avif"
+            alt=""
+            className="h-full w-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/10 md:from-white/85 md:via-white/70 md:to-transparent" />
+        </div>
+        <div className="mx-auto w-full max-w-6xl px-5">
+          <div className="max-w-xl">
+            <p className="mb-2 text-xs font-semibold text-brand">
+              ENGINEERING EFFICIENT PACKAGING
+            </p>
+            <h1 className="text-4xl font-extrabold leading-tight text-navy md:text-5xl">
+              Packaging Solutions for a{" "}
+              <span className="text-brand">Smarter Tomorrow</span>
+            </h1>
+            <p className="my-5 max-w-prose text-mute">
+              BRAINT designs and manufactures high-performance packaging
+              machinery to help businesses pack smarter, faster and more
+              efficiently.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/enquiry"
+                className="rounded-md bg-brand px-6 py-3 font-semibold text-white hover:opacity-90"
+              >
+                Get a Quote
+              </Link>
+              <Link
+                href="/products"
+                className="rounded-md border-2 border-navy px-6 py-3 font-semibold text-navy hover:bg-navy hover:text-white"
+              >
+                View Machines
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-soft py-6">
+        <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-5 px-5 md:grid-cols-4">
+          {stats.map(([big, small]) => (
+            <li key={big} className="border-l-2 border-brand pl-4">
+              <b className="block text-xl text-navy">{big}</b>
+              <span className="text-sm text-mute">{small}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+          
+      <IndustriesSection />
+      <GlobalPresenceSection />
+
+      <section className="py-16">
+        <div className="mx-auto max-w-6xl px-5">
+          <h2 className="text-3xl font-extrabold text-navy">
+            Our Packaging Machines
+          </h2>
+          <p className="mb-8 mt-2 text-mute">Engineered for performance.</p>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {products.map((p) => (
+              <ProductCard key={p.slug} p={p} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-navy py-16 text-white">
+        <div className="mx-auto max-w-6xl px-5">
+          <h2 className="text-3xl font-extrabold">
+            Engineered for Efficiency.{" "}
+            <span className="text-brand">Built for Your Growth.</span>
+          </h2>
+          <p className="my-4 max-w-prose text-blue-100">
+            From concept to completion, we deliver packaging solutions that
+            raise productivity and cut operating costs.
+          </p>
+          <Link
+            href="/enquiry"
+            className="inline-block rounded-md bg-brand px-6 py-3 font-semibold hover:opacity-90"
+          >
+            Request a Callback
+          </Link>
+        </div>
+      </section>
+    </>
+  );
+}
