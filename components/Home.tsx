@@ -5,10 +5,10 @@ import IndustriesSection from "@/components/IndustriesSection";
 import GlobalPresenceSection from "@/components/GlobalPresenceSection";
 
 const stats = [
-  ["5+", "Years of Experience"],
-  ["50+", "Happy Clients"],
-  ["Reliable", "Support and Services"],
-  ["End-to-End", "Packaging Solution"],
+  { value: "5+", label: "Years of Experience", icon: "medal" },
+  { value: "50+", label: "Happy Clients", icon: "clients" },
+  { value: "Reliable", label: "Support and Services", icon: "support" },
+  { value: "End-to-End", label: "Packaging Solution", icon: "boxes" },
 ];
 
 export default function Home() {
@@ -56,11 +56,22 @@ export default function Home() {
       </section>
 
       <section className="bg-soft py-6">
-        <ul className="mx-auto grid site-container grid-cols-2 gap-5 px-5 md:grid-cols-4">
-          {stats.map(([big, small]) => (
-            <li key={big} className="border-l-2 border-brand pl-4">
-              <b className="block text-xl text-navy">{big}</b>
-              <span className="text-sm text-mute">{small}</span>
+        <ul className="mx-auto grid site-container grid-cols-2 gap-5 md:grid-cols-4">
+          {stats.map(({ value, label, icon }) => (
+            <li
+              key={value}
+              className={`flex items-center justify-center gap-3 ${icon === "medal" ? "" : "border-l-2 border-brand pl-4"}`}
+            >
+              <img
+                src={`/svg/${icon}.svg`}
+                alt=""
+                aria-hidden="true"
+                className={`shrink-0 ${icon === "medal" ? "h-16 w-16" : "h-12 w-12"}`}
+              />
+              <div>
+                <b className="block text-xl text-navy">{value}</b>
+                <span className="text-sm text-mute">{label}</span>
+              </div>
             </li>
           ))}
         </ul>
@@ -83,7 +94,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-navy py-16 text-white">
+      {/* <section className="bg-navy py-16 text-white">
         <div className="mx-auto site-container px-5">
           <h2 className="text-3xl font-extrabold">
             Engineered for Efficiency.{" "}
@@ -100,7 +111,7 @@ export default function Home() {
             Request a Callback
           </Link>
         </div>
-      </section>
+      </section> */}
     </>
   );
 }
