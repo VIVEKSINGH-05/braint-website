@@ -28,7 +28,13 @@ export default function GlobalPresenceSection() {
             href="/about"
             className="inline-flex items-center gap-3 rounded-md border border-white/70 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white hover:text-navy"
           >
-            Our Global Presence <span aria-hidden="true">?</span>
+            Our Global Presence{" "}
+            <img
+              src="/svg/arrow.svg"
+              alt=""
+              aria-hidden="true"
+              className="h-5 w-5 brightness-0 invert"
+            />
           </Link>
         </div>
         <div className="grid grid-cols-3 divide-x divide-brand/70 border-y border-white/20 py-5 text-center">

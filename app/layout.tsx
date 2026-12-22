@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import "./globals.css";
-import { Header, Footer } from "@/components/Chrome";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {

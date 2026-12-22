@@ -40,9 +40,15 @@ export default function Home() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/enquiry"
-                className="rounded-md bg-brand px-6 py-3 font-semibold text-white hover:opacity-90"
+                className="flex gap-2 items-center rounded-md bg-brand px-6 py-3 font-semibold text-white hover:opacity-90"
               >
                 Get a Quote
+                <img
+                  src="/svg/arrow.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="h-5 w-5 brightness-0 invert"
+                />
               </Link>
               <Link
                 href="/products"

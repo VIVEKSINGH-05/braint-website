@@ -1,40 +1,4 @@
-import Link from "next/link";
-import { SITE } from "@/lib/site";
-
-export function Header() {
-  return (
-    <header className="sticky top-0 z-10 border-b border-line bg-white/95 backdrop-blur">
-      <div className="mx-auto flex site-container flex-wrap items-center justify-between gap-3 px-5 py-3">
-        <Link
-          href="/"
-          className="text-xl font-extrabold tracking-[.14em] text-navy"
-        >
-          BRAINT
-          <small className="block text-[.55rem] tracking-[.3em] text-brand">
-            PACKAGING SOLUTIONS
-          </small>
-        </Link>
-        <nav className="flex items-center gap-5 text-sm font-medium">
-          <Link href="/" className="hover:text-brand">
-            Home
-          </Link>
-          <Link href="/products" className="hover:text-brand">
-            Products
-          </Link>
-          <Link href="/about" className="hover:text-brand">
-            About Us
-          </Link>
-          <Link
-            href="/enquiry"
-            className="rounded-md bg-brand px-4 py-2 text-white hover:opacity-90"
-          >
-            Enquiry
-          </Link>
-        </nav>
-      </div>
-    </header>
-  );
-}
+﻿import Link from "next/link";
 
 export function Footer() {
   return (
@@ -84,7 +48,7 @@ export function Footer() {
             </p>
             <form
               className="mt-8 flex h-14 overflow-hidden rounded-lg bg-white"
-              // onSubmit={(event) => event.preventDefault()}     //the footer’s <form> in a Server Component. In Next.js, event handlers such as onSubmit can only be passed from Client Components.
+              // onSubmit={(event) => event.preventDefault()}     //the footerâ€™s <form> in a Server Component. In Next.js, event handlers such as onSubmit can only be passed from Client Components.
             >
               <label className="sr-only" htmlFor="footer-email">
                 Your email address
@@ -100,7 +64,12 @@ export function Footer() {
                 aria-label="Subscribe"
                 className="flex w-16 shrink-0 items-center justify-center bg-brand text-2xl text-white transition hover:brightness-110"
               >
-                →
+                <img
+                  src="/svg/arrow.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="h-6 w-6 brightness-0 invert"
+                />
               </button>
             </form>
           </div>
@@ -108,7 +77,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-blue-200/15 pt-6 text-blue-100/90 sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} BRAINT Packaging Solutions. All rights
+            Â© {new Date().getFullYear()} BRAINT Packaging Solutions. All rights
             reserved.
           </p>
           <p>Engineered for a Smarter Tomorrow | Made in India</p>
