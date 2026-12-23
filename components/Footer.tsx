@@ -8,9 +8,14 @@ export function Footer() {
           <div>
             <Link
               href="/"
-              className="text-2xl font-extrabold tracking-[.14em] text-white"
+              aria-label="BRAINT Packaging Solutions home"
+              className="inline-flex rounded-md bg-white p-2"
             >
-              BRAINT
+              <img
+                src="/coverImages/BRAINT_Logo_Transparent.png"
+                alt="BRAINT Packaging Solutions"
+                className="h-20 w-36 object-contain"
+              />
             </Link>
             <p className="mt-5 max-w-[44ch] text-blue-100/90">
               Engineering efficient packaging solutions to help businesses pack
@@ -77,7 +82,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-blue-200/15 pt-6 text-blue-100/90 sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Â© {new Date().getFullYear()} BRAINT Packaging Solutions. All rights
+            © {new Date().getFullYear()} BRAINT Packaging Solutions. All rights
             reserved.
           </p>
           <p>Engineered for a Smarter Tomorrow | Made in India</p>

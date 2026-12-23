@@ -137,20 +137,13 @@ export function Header() {
         <Link
           href="/"
           aria-label="BRAINT Packaging Solutions home"
-          className="flex shrink-0 items-center gap-2.5 text-xl font-extrabold tracking-[.14em] text-navy"
+          className="flex shrink-0 items-center"
         >
-          <span
-            aria-hidden="true"
-            className="flex h-10 w-10 items-center justify-center rounded-full border-[3px] border-navy text-[1.4rem] italic leading-none text-brand"
-          >
-            B
-          </span>
-          <span className="leading-none">
-            BRAINT
-            <small className="mt-1.5 block text-[.48rem] tracking-[.26em] text-navy">
-              PACKAGING <span className="text-brand">SOLUTIONS</span>
-            </small>
-          </span>
+          <img
+            src="/coverImages/BRAINT_Logo_Transparent.png"
+            alt="BRAINT Packaging Solutions"
+            className="h-[68px] w-[116px] object-contain sm:h-[72px] sm:w-[124px]"
+          />
         </Link>
 
         <nav
