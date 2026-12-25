@@ -30,12 +30,12 @@ export default function EnquiryForm() {
     try {
       const attachmentData = attachment
         ? await new Promise<string>((resolve, reject) => {
-            const reader = new FileReader();
-            reader.onload = () =>
-              resolve(String(reader.result).split(",")[1] ?? "");
-            reader.onerror = reject;
-            reader.readAsDataURL(attachment);
-          })
+          const reader = new FileReader();
+          reader.onload = () =>
+            resolve(String(reader.result).split(",")[1] ?? "");
+          reader.onerror = reject;
+          reader.readAsDataURL(attachment);
+        })
         : undefined;
       const r = await fetch("/api/enquiry", {
         method: "POST",
@@ -44,10 +44,10 @@ export default function EnquiryForm() {
           ...data,
           attachment: attachment
             ? {
-                name: attachment.name,
-                type: attachment.type,
-                data: attachmentData,
-              }
+              name: attachment.name,
+              type: attachment.type,
+              data: attachmentData,
+            }
             : undefined,
         }),
       });

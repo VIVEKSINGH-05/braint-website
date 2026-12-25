@@ -53,7 +53,7 @@ export function Footer() {
             </p>
             <form
               className="mt-8 flex h-14 overflow-hidden rounded-lg bg-white"
-              // onSubmit={(event) => event.preventDefault()}     //the footerâ€™s <form> in a Server Component. In Next.js, event handlers such as onSubmit can only be passed from Client Components.
+            // onSubmit={(event) => event.preventDefault()}     //the footerâ€™s <form> in a Server Component. In Next.js, event handlers such as onSubmit can only be passed from Client Components.
             >
               <label className="sr-only" htmlFor="footer-email">
                 Your email address

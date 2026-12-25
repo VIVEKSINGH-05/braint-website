@@ -34,7 +34,13 @@ export async function POST(req: Request) {
         reply_to: d.email,
         subject: `New enquiry from ${d.name}`,
         text,
-        ...(d.attachment?.data ? { attachments: [{ filename: d.attachment.name, content: d.attachment.data }] } : {}),
+        ...(d.attachment?.data
+          ? {
+              attachments: [
+                { filename: d.attachment.name, content: d.attachment.data },
+              ],
+            }
+          : {}),
       }),
     });
     if (!r.ok) return Response.json({ error: "Mail failed" }, { status: 500 });
