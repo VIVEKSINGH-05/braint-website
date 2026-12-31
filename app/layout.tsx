@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import "./globals.scss";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { PageLoader } from "@/components/PageLoader";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -52,6 +53,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <PageLoader />
       </body>
     </html>
   );
