@@ -1,5 +1,6 @@
-﻿import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from "next";
+// @ts-ignore: SCSS side-effect imports are handled by Next.js.
+import "./globals.scss";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE } from "@/lib/site";

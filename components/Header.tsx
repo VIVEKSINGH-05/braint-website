@@ -68,23 +68,23 @@ const quickLinks = [
     icon: "about",
     href: "/about",
   },
-  {
-    title: "Career",
-    detail: "Join our growing team",
-    icon: "career",
-    href: "/about",
-  },
-  {
-    title: "Blog",
-    detail: "Insights, news and updates",
-    icon: "blog",
-    href: "/about",
-  },
+  // {
+  //   title: "Career",
+  //   detail: "Join our growing team",
+  //   icon: "career",
+  //   href: "/about",
+  // },
+  // {
+  //   title: "Blog",
+  //   detail: "Insights, news and updates",
+  //   icon: "blog",
+  //   href: "/about",
+  // },
   {
     title: "Downloads",
-    detail: "Brochures, catalogues & resources",
+    detail: "Company catalogue and product solutions",
     icon: "downloads",
-    href: "/products",
+    href: "/downloads",
   },
   {
     title: "Contact Us",
@@ -159,9 +159,9 @@ export function Header() {
           >
             Products
           </Link>
-          <Link href="/#solutions" className="py-3 hover:text-brand">
+          {/* <Link href="/#solutions" className="py-3 hover:text-brand">
             Solutions
-          </Link>
+          </Link> */}
           <Link
             href="/enquiry"
             className={navLinkClass(pathname.startsWith("/enquiry"))}
